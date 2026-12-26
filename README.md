@@ -16,3 +16,8 @@ python3 -m unittest discover -s tests -v
 ```
 
 License: MIT.
+
+
+---
+
+Built by [SociuSapient](https://sociusapient.com/) — a person and two AI minds, working as one studio.
